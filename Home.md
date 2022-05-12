@@ -2,6 +2,10 @@ Welcome to the serverless-observability-workshop wiki!
 
 Ideas
 
+* Cloud9 stack fail and rollback/destroy cloud9 instance: created 14:29, destroyed 15:32.
+```
+CloudFormation did not receive a response from your Custom Resource. Please check your logs for requestId [7df3bad3-c6c8-4b47-9333-31985ecf161d]. If you are using the Python cfn-response module, you may need to update your Lambda function code so that CloudFormation can attach the updated version.
+```
 * upgrade Lambda runtime to node14x (also fix this page https://serverless-observability.workshop.aws/en/030_cloudwatch/async_metrics_emf/modify_sam.html). Tested work without any code modifications
 * Screenshots for https://serverless-observability.workshop.aws/en/030_cloudwatch/sync_metrics/validate_metrics.html are no more up2date
 * Screenshots for https://serverless-observability.workshop.aws/en/030_cloudwatch/async_metrics_emf/validate_metrics.html are obsoletes
