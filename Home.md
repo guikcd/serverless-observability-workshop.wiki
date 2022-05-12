@@ -120,3 +120,4 @@ NOTICES
 
         More information at: https://github.com/aws/aws-cdk/issues/19836
 ```
+* Operational dashboard on https://serverless-observability.workshop.aws/en/030_cloudwatch/dashboards/create_dashboard.html is empty just the first metric is OK
