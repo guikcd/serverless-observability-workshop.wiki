@@ -7,3 +7,116 @@ Ideas
 * Screenshots for https://serverless-observability.workshop.aws/en/030_cloudwatch/async_metrics_emf/validate_metrics.html are obsoletes
 * Same for https://serverless-observability.workshop.aws/en/030_cloudwatch/alarms/create_alarm.html
 * Same for https://serverless-observability.workshop.aws/en/030_cloudwatch/dashboards/create_dashboard.html
+* cdk warnings:
+```
+$ cdk deploy -c stack_name=monitoring-app
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/aws-cloudwatch.CommonMetricOptions#dimensions is deprecated.
+  Use 'dimensionsMap' instead.
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/core.ConstructNode#metadata is deprecated.
+  use `metadataEntry`
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/core.ConstructNode#metadata is deprecated.
+  use `metadataEntry`
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/core.ConstructNode#metadata is deprecated.
+  use `metadataEntry`
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/core.ConstructNode#metadata is deprecated.
+  use `metadataEntry`
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/core.ConstructNode#metadata is deprecated.
+  use `metadataEntry`
+  This API will be removed in the next major release.
+[WARNING] @aws-cdk/core.ConstructNode#metadata is deprecated.
+  use `metadataEntry`
+  This API will be removed in the next major release.
+```
+* cdk upgrade to v2:
+```
+****************************************************
+*** Newer version of CDK is available [2.24.0]   ***
+*** Upgrade recommended (npm install -g aws-cdk) ***
+****************************************************
+
+NOTICES
+
+19836   AWS CDK v1 entering maintenance mode soon
+
+        Overview: AWS CDK v1 is entering maintenance mode on June 1, 2022.
+                  Migrate to AWS CDK v2 to continue to get the latest features
+                  and fixes!
+
+        Affected versions: framework: 1.*, cli: 1.*
+
+        More information at: https://github.com/aws/aws-cdk/issues/19836
+```
