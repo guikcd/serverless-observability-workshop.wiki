@@ -132,4 +132,4 @@ aws logs start-query --log-group-name /aws/lambda/$getAllItemsFunction --start-t
 * Increase Cloud9 disk size? free space 1Go
 * All jq | sed to be replace with jq --raw-output
 * https://serverless-observability.workshop.aws/en/090_insights/lambda_insights.html Distributed tracing broken link
-* https://serverless-observability.workshop.aws/en/120_cleanup/workspace.html: Remove CloudFormation Serverless-Observability-Wksp-C9 stack instead the Cloud0 directly
+* https://serverless-observability.workshop.aws/en/120_cleanup/workspace.html: Remove CloudFormation Serverless-Observability-Wksp-C9 stack instead the Cloud0 directly and also ELIMINAR SYNTHETIC CANARY API title to be rewritten
