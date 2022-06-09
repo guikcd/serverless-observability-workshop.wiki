@@ -125,5 +125,8 @@ NOTICES
         More information at: https://github.com/aws/aws-cdk/issues/19836
 ```
 * Operational dashboard on https://serverless-observability.workshop.aws/en/030_cloudwatch/dashboards/create_dashboard.html is empty just the first metric is OK
-* https://serverless-observability.workshop.aws/en/050_logging/logging-consumers/querying_logs.html use 24 August 2022 -> 2023
+* https://serverless-observability.workshop.aws/en/050_logging/logging-consumers/querying_logs.html use 24 August 2022 -> 2023. Or use
+```
+aws logs start-query --log-group-name /aws/lambda/$getAllItemsFunction --start-time $(date --date="2 year ago" "+%s") --end-time $(date "+%s") --query-string 'fields @message | limit 10'
+```
 * Increase Cloud9 disk size?
