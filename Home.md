@@ -2,7 +2,7 @@ Welcome to the serverless-observability-workshop wiki!
 
 Ideas
 
-* Cloud9 stack fail and rollback/destroy cloud9 instance: created 14:29, destroyed 15:32.
+* --(Cloud9 stack fail and rollback/destroy cloud9 instance: created 14:29, destroyed 15:32.)--
 ```
 CloudFormation did not receive a response from your Custom Resource. Please check your logs for requestId [7df3bad3-c6c8-4b47-9333-31985ecf161d]. If you are using the Python cfn-response module, you may need to update your Lambda function code so that CloudFormation can attach the updated version.
 ```
