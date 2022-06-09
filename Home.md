@@ -129,4 +129,5 @@ NOTICES
 ```
 aws logs start-query --log-group-name /aws/lambda/$getAllItemsFunction --start-time $(date --date="2 year ago" "+%s") --end-time $(date "+%s") --query-string 'fields @message | limit 10'
 ```
-* Increase Cloud9 disk size?
+* Increase Cloud9 disk size? free space 1Go
+* All jq | sed to be replace with jq --raw-output
